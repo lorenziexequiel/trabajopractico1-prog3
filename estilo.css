@@ -1,0 +1,20 @@
+body {
+    background-color: #f0f0f0;
+    color: #333333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    color: #64570a;
+    font-size: 32px;
+}
+
+h2 {
+    color: #ebcc1f;
+    font-size: 32px;
+}
+
+
+p {
+    font-size: 16px;
+}
